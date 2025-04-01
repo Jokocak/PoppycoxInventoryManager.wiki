@@ -1,4 +1,6 @@
 # Poppycox Inventory Optimization Project
+
+
 ## 1. Business Understanding
 ### Problem Statement
 Predict weekly inventory stock levels for the Poppycox food truck to minimize expenses and maximize profits.
@@ -9,47 +11,31 @@ Predict weekly inventory stock levels for the Poppycox food truck to minimize ex
 
 
 ### Deliverable
-- Business Overview Document
+- **Business Overview Document**
 
 
+## 2. Data Collection & Exploration (EDA)
+### Gather Data
+- **Internal Data:**
+     - Sales data
+     - Purchase records for inventory items
+     - Quantity of item sales
 
+- **External Data:**
+     - Weather
+     - Holidays
+     - Events
+     - Location
 
+### Visualize Data and Identify Patterns
+- Plot sales trends
+- Analyze seasonal patterns, weekly/monthly variations
+- Perform correlation analysis with external factors (weather, events, etc.)
+- Identify missing data and anomalies (outliers, unexpected patterns)
 
-
-
-
-
-
-
-
-
-
-2. Data Collection & Exploration (EDA)
-Gather Data
-Internal Data:
-Sales data
-Purchase records for inventory items
-Quantity of item sales
-
-
-External Data:
-Weather
-Holidays
-Events
-Location
-
-
-Visualize Data and Identify Patterns
-Plot sales trends
-Analyze seasonal patterns, weekly/monthly variations
-Perform correlation analysis with external factors (weather, events, etc.)
-Identify missing data and anomalies (outliers, unexpected patterns)
-
-
-Document Insights
-Deliverable
-Python Notebook documenting data exploration, visualizations, and insights
-Preliminary Insights Report highlighting trends and correlations
+### Deliverable
+- **Python Notebook** documenting data exploration, visualizations, and insights
+- **Preliminary Insights Report** highlighting trends and correlations
 
 
 
