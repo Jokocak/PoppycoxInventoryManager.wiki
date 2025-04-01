@@ -14,6 +14,13 @@ Predict weekly inventory stock levels for the Poppycox food truck to minimize ex
 - **Business Overview Document**
 
 
+
+
+
+
+
+
+
 ## 2. Data Collection & Exploration (EDA)
 ### Gather Data
 - **Internal Data:**
