@@ -30,7 +30,7 @@ This project not only streamlines the inventory management process but also leve
 - **Data Analysis:** Comprehensive data science analyses and predictive modeling, managed separately to ensure clarity and maintainability.
 
 ## 🚧 Getting Started
-- Refer to the [[README](https://chatgpt.com/c/README.md)](README.md) for detailed setup instructions and prerequisites.
+- Refer to the [[README](README.md)](README.md) for detailed setup instructions and prerequisites.
 - Explore each component of the application to understand the functionalities provided and how they integrate together.
 
 ---
